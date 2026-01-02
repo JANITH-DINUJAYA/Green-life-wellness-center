@@ -1,0 +1,193 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+
+body{
+    background: white;
+    color: black;
+    margin: 0;
+}
+#Header{
+background-image: url(images/Gym-background.jpg);
+background-size: cover;
+background-position: center;
+height: 100vh;
+filter: brightness(60%);
+
+}
+.heading{
+    font-size: 24px;
+    color: white;
+    position: absolute;
+    top: 10px;
+    left: 33%;
+}
+p{
+    color: white;
+    position: absolute;
+    top: 62px;
+    left: 37%;
+}
+
+
+#sign{
+    display: flex;
+    flex-direction: column;
+   justify-content: center;
+    font-size: 18px;
+    position:absolute;
+    align-items: center;
+     top: 25%;
+     left: 67%;
+     
+     border: 2px solid black;
+     padding: 130px 85px;
+     padding-bottom: 65px;
+     
+}
+.logo{
+    width: 120px;
+    height: auto;
+    margin-bottom: 50px;
+    margin-top: 0%;
+}
+.username{
+
+    padding: 16px 25px;
+}
+.password{
+    margin-bottom: 10px;
+    margin-left: 4.7%;
+     
+}
+.SignIn-btn {
+    display: flex;
+    flex-direction: column;
+    width: 93.5px;   
+    height: 30px; 
+   margin-left: 86px;
+    border: 2px solid black;
+    background-color: red;
+    border-radius: 5px;
+    color: black;
+    font-weight: bold;
+    gap: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    text-align: center;
+    line-height: 1.2;           
+    transition: background-color 0.3s ease;
+}
+.SignIn-btn:hover {
+  background-color: #f6ff00;
+}
+.SignUp-btn{
+    width: 91px;
+    height: 30px;
+   padding: 11px 14px;
+   margin-top: 10px;
+   display: inline-block;
+    white-space: nowrap;
+    text-decoration: none;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 2px solid black;
+     background-color: aqua;
+     color: black;
+     font-weight: bold;
+     line-height: 10px;
+      cursor: pointer;
+  transition: background-color 0.3s ease;
+   
+   
+}
+.SignUp-btn:hover {
+  background-color: #0056b3;
+}
+
+footer{
+        background: #b0b0b0;
+        padding-top: 40px;
+		
+		
+    }
+    .container{
+        width: 1140px;
+		height: 120px;
+        margin: auto;
+        display: flex;
+        justify-content: center;
+		color: white;
+		gap: 400px;
+    }
+    .footer-content{
+        width: 33.3%;
+    }
+    h3{
+        font-size: 28px;
+        margin-bottom: 15px;
+        text-align: center;
+		color: white;
+    }
+    
+	   h2{
+		margin-right: 180px;
+        font-size: 28px;
+        margin-bottom: 15px;
+        text-align: center;
+		color: white;
+    }
+    h3{
+        font-size: 28px;
+        margin-bottom: 15px;
+        text-align: center;
+		color: white;
+    }
+    .contact-content p{
+        width:190px;
+        margin: auto;
+        padding: 7px;
+		
+    }
+    .contact-content ul{
+        text-align: center;
+    }
+ 
+    .social-icons{
+        text-align: center;
+        padding: 0;
+    }
+    .social-icons li{
+        display: inline-block;
+        text-align: center;
+        padding: 5px;
+    }
+    .social-icons i{
+        color: white;
+        font-size: 25px;
+    }
+    a{
+        text-decoration: none;
+    }
+    a:hover{
+        color: #f18930;
+    }
+    .social-icons i:hover{
+        color: #f18930;
+    }
+    .bottom-bar{
+        background: #cfffe6;
+        text-align: center;
+        padding: 4px 0;
+        margin-top: 50px;
+    }
+    .bottom-bar p{
+        color: #343434;
+        margin: 0;
+        font-size: 16px;
+        padding: 7px;
+    }
+

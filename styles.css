@@ -1,0 +1,282 @@
+*{
+    margin: 0;
+	
+	font-family: 'poppins',sans-serif;
+	
+}
+body{
+	background: rgb(197, 212, 243);
+	color: black;
+	margin: 0;
+	background-image: url("images/images (17).jpg");
+	background-size: cover;
+	background-position: center;
+	
+	width: 100%;
+    height: 130vh;
+}
+
+.Logout{
+position: absolute;
+	text-decoration: none;
+	background-color:   rgb(54, 215, 255);
+	padding: 10px 15px;
+	left: 94%;
+	 z-index: 10;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.Logout:hover {
+  background-color: rgb(58, 55, 255);
+}
+
+.header{
+	
+   display: flex;
+   align-items: flex-start;
+   padding: 1.5px 10px;
+   gap: 14%;
+   border: 0.5px solid #7a7a7a ;
+   background-color: transparent;
+   
+	
+}
+	.logo{
+     
+	width: 110px;
+	height: auto;
+}
+
+nav{
+	margin-top: 20px;
+	display: flex;
+	align-items: center;
+	
+}
+nav ul{
+	display: flex;
+	gap: 61px;
+	padding: 0;
+    margin: 0;
+}
+nav ul li{
+	font-size: 16px;
+ text-decoration: none;
+ font-weight: bold;
+ color: black;
+ list-style: none;
+ white-space: nowrap;
+ 
+}
+
+ul li a {
+	text-decoration: none;
+	 color: black;
+}
+li{
+	margin-top: 20px;
+}
+.type{
+	font-size: 16px;
+	font-weight: bold;
+     width: 100px;
+    height: 35px;
+	display: block;
+	padding-bottom: 15px;
+	background-color:transparent ;
+	border:#cfffe6 ;
+    
+}
+.type:hover{
+	color:#f18930;
+}
+.appointment {
+	font-size: 16px;
+	font-weight: bold;
+     width: 130px;
+    height: 35px;
+	display: block;
+	padding-bottom:10px;
+	background-color:transparent ;
+	border:#cfffe6 ;
+    
+}
+.appointment:hover{
+	color: #f18930;
+}
+
+.Logout{
+	position: absolute;
+	left: 90%;
+	text-decoration: none;
+	
+	background-color:   rgb(54, 215, 255);
+    bottom: 89.7%;
+	border-radius: 20px;
+	 z-index: 10;
+}
+
+
+
+.cont{
+	position: relative;
+}
+.cont .wrapper{
+	width: 85vw;
+    height: 75vh;
+	box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.6);
+	margin: 0rem auto;
+	overflow: hidden;
+}
+.cont .wrapperholder{
+	display: grid;
+	grid-template-columns: repeat(5, 100%);
+	height: 100%;
+	width: 100%;
+	animation:slider  30s  ease-in-out infinite alternate;
+	
+}
+.cont #slider1{
+	background: url(images/DSC_6872.jpg);
+	background-position: center
+}
+.cont #slider2{
+	background:url(images/OuterCircle_Spin_1200x1000.jpg) ;
+	background-position: center
+}
+.cont #slider3{
+	background:url(images/investment-management-company-fitness-studio.jpg) ;
+	background-position: center
+}
+.cont #slider4{
+	background:url(images/25_20210915215133_9645633_large.jpg) ;
+	background-position: center
+}
+.cont #slider5{
+	background:url(images/gym-in-dubai-Covr-31-05.jpg) ;
+	background-position: center
+}
+.cont .holderbtn .button{
+	background-color: rgb(141, 249, 255);
+	width: 15px;
+	height: 15px;
+	border-radius: 15px;
+	display: inline-block;
+	margin: 3rem;
+}
+.cont .holderbtn{
+	position: absolute;
+	left: 30%;
+	top: 96%;
+}
+.button:hover{
+	box-shadow: 0px 0px 7px 4px rgba(0, 166, 255, 0.6);
+}
+@keyframes slider {
+   
+    0% { transform: translateX(0%); }
+    15% { transform: translateX(0%); }
+
+    20% { transform: translateX(-100%); }
+
+    35% { transform: translateX(-100%); }
+
+    40% { transform: translateX(-200%); }
+   
+    55% { transform: translateX(-200%); }
+
+    60% { transform: translateX(-300%); }
+
+    75% { transform: translateX(-300%); }
+
+    80% { transform: translateX(-400%); } 
+    
+    95% { transform: translateX(-400%); }
+
+    100% { transform: translateX(0%); }
+}
+
+footer{
+        background: #313131;
+        padding-top: 40px;
+		bottom: 0%;
+		
+    }
+	
+    .container{
+        width: 1140px;
+		height: 120px;
+        margin: auto;
+        display: flex;
+        justify-content: center;
+		color: white;
+		gap: 400px;
+    }
+    .footer-content{
+        width: 33.3%;
+    }
+    h3{
+        font-size: 28px;
+        margin-bottom: 15px;
+        text-align: center;
+		color: white;
+    }
+    
+	   h2{
+		margin-right: 180px;
+        font-size: 28px;
+        margin-bottom: 15px;
+        text-align: center;
+		color: white;
+    }
+    h3{
+        font-size: 28px;
+        margin-bottom: 15px;
+        text-align: center;
+		color: white;
+    }
+    .contact-content p{
+        width:190px;
+        margin: auto;
+        padding: 7px;
+		
+    }
+    .contact-content ul{
+        text-align: center;
+    }
+ 
+    .social-icons{
+        text-align: center;
+        padding: 0;
+    }
+    .social-icons li{
+        display: inline-block;
+        text-align: center;
+        padding: 5px;
+    }
+    .social-icons i{
+        color: white;
+        font-size: 25px;
+    }
+    a{
+        text-decoration: none;
+    }
+    a:hover{
+        color: #f18930;
+    }
+    .social-icons i:hover{
+        color: #f18930;
+    }
+    .bottom-bar{
+        background: #cfffe6;
+        text-align: center;
+        padding: 4px 0;
+        margin-top: 50px;
+    }
+    .bottom-bar p{
+        color: #343434;
+        margin: 0;
+        font-size: 16px;
+        padding: 7px;
+    }
+
